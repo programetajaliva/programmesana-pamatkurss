@@ -1,5 +1,6 @@
 # Programmēšana - pamatkurss
 Autors: **Līva Kārkliņa**
+
 ## Kā palaist
  - uzspied pogu palaist
 - apstiprinat

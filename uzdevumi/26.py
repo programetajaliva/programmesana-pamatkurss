@@ -1,4 +1,5 @@
 """
+
 Autors: Līva Kārkliņa
 Datums: 02.12.2026
 Spēles mērķis: Savākt visus punktus un izvairīties no šķēršļiem, lai sasniegtu nākamo līmeni.
