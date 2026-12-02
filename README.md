@@ -1,4 +1,5 @@
-# Programmēšana - pamatkurss
+# programmesana-pamatkurss
+progremetajaliva
 Autors: **Līva Kārkliņa**
 
 ## Kā palaist
@@ -19,6 +20,17 @@ float = c
 2
 8
 
+
+
+## Skaitļu duelītis
+
+* **Kā palaist `26.py`:** Atver termināli mapē ar failu un izpildi komandu `python 26.py`, pēc tam ievadi prasītos varoņa datus.
+
+* **Formula:** `(speks ** 2) * veiksme // 2` — uzbrukuma spēks tiek kāpināts kvadrātā, reizināts ar veiksmes koeficientu un dalīts ar 2 (atstājot veselo daļu).
+
+* **Darba vieta:** Lai ievērotu ergonomikas principus, novietoju monitoru acu augstumā un noregulēju krēslu tā, lai mugura būtu taisna un kājas stabili balstītos pret grīdu.
+
+## Piezīmes
 
 
 
